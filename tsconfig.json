@@ -12,7 +12,6 @@
     "allowSyntheticDefaultImports": true,
     "allowImportingTsExtensions": true,
     "forceConsistentCasingInFileNames": true,
-    "baseUrl": "${configDir}",
     "paths": {
       "@": ["${configDir}/src"],
       "@/*": ["${configDir}/src/*"],
