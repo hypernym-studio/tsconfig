@@ -18,14 +18,15 @@
     "tsconfig.json"
   ],
   "keywords": [
-    "hyper",
     "hypernym",
+    "hyper",
     "typescript",
     "configuration",
     "shareable",
     "tsconfig",
     "presets",
     "config",
+    "types",
     "esm",
     "ts"
   ],
