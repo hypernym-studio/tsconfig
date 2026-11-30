@@ -9,14 +9,10 @@
     "allowJs": true,
     "noEmit": true,
     "resolveJsonModule": true,
-    "allowSyntheticDefaultImports": true,
     "allowImportingTsExtensions": true,
-    "forceConsistentCasingInFileNames": true,
     "paths": {
       "@": ["${configDir}/src"],
-      "@/*": ["${configDir}/src/*"],
-      "~": ["${configDir}/src"],
-      "~/*": ["${configDir}/src/*"]
+      "@/*": ["${configDir}/src/*"]
     }
   },
   "include": [
@@ -29,11 +25,7 @@
     "${configDir}/package/**/*",
     "${configDir}/packages/**/*",
     "${configDir}/*.js",
-    "${configDir}/*.mjs",
-    "${configDir}/*.cjs",
     "${configDir}/*.ts",
-    "${configDir}/*.mts",
-    "${configDir}/*.cts",
     "${configDir}/*.json"
   ],
   "exclude": [
