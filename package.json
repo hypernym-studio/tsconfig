@@ -1,7 +1,7 @@
 {
   "name": "@hypernym/tsconfig",
   "version": "2.7.2",
-  "author": "Hypernym Studio",
+  "author": "Ivo Dolenc",
   "description": "Hypernym's internal config for TypeScript.",
   "license": "MIT",
   "repository": {
@@ -35,8 +35,8 @@
     "generate:changelog": "hyperchangelog"
   },
   "peerDependencies": {
-    "@types/node": ">=20.0.0",
-    "typescript": ">=5.0.0"
+    "@types/node": ">=24.0.0",
+    "typescript": ">=6.0.0"
   },
   "peerDependenciesMeta": {
     "@types/node": {
@@ -45,6 +45,6 @@
   },
   "devDependencies": {
     "@hypernym/changelog": "^0.3.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   }
 }
