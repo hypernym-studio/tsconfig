@@ -20,7 +20,7 @@
 
 ## Usage
 
-```js
+```ts
 // tsconfig.json
 
 {
@@ -36,6 +36,7 @@
 {
   "extends": "@hypernym/tsconfig",
   "compilerOptions": {
+    "types": ["node"],
     "paths": {
       "@": ["./src"],
       "@/*": ["./src/*"]
