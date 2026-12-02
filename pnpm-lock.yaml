@@ -13,8 +13,8 @@ importers:
         version: 26.6.11
     devDependencies:
       '@hypernym/changelog':
-        specifier: ^0.3.0
-        version: 0.3.0(@types/node@26.6.11)(typescript@7.0.2)
+        specifier: ^0.10.0
+        version: 0.10.0(@types/node@26.6.11)(typescript@7.0.2)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -24,12 +24,12 @@ packages:
   '@hypernym/args@0.3.7':
     resolution: {integrity: sha512-PyX6+VqJ3YJ/jK9MOZahzuUpCUaxym0QdcHn+yNAJinmeoNKclh6AMveuOk/HuiEHOtDP59SY2voEBDiyUhFQA==}
 
-  '@hypernym/changelog@0.3.0':
-    resolution: {integrity: sha512-ojbp6t9teO/Ith+F5vZ7W2OyDTv9Y7GMAyO0lePIgia18KBmYis0L7dc1a5FjC+f5QoWIWXH89gWpzz7pG0hdA==}
+  '@hypernym/changelog@0.10.0':
+    resolution: {integrity: sha512-adQtlzZn8jSvQ98tlylGXtBEOiGakYvC+/GNPKAF9kfPv/cQZ9Y4bG2FuTC311qF1JsRoyCU+aQLHG5z3NQc6w==}
     hasBin: true
     peerDependencies:
-      '@types/node': '>=20.0.0'
-      typescript: '>=5.0.0'
+      '@types/node': '>=24.0.0'
+      typescript: '>=6.0.0'
     peerDependenciesMeta:
       '@types/node':
         optional: true
@@ -193,7 +193,7 @@ snapshots:
 
   '@hypernym/args@0.3.7': {}
 
-  '@hypernym/changelog@0.3.0(@types/node@26.6.11)(typescript@7.0.2)':
+  '@hypernym/changelog@0.10.0(@types/node@26.6.11)(typescript@7.0.2)':
     dependencies:
       '@hypernym/args': 0.3.7
       '@hypernym/colors': 1.0.8(@types/node@26.6.11)(typescript@7.0.2)

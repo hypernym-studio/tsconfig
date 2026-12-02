@@ -44,7 +44,7 @@
     }
   },
   "devDependencies": {
-    "@hypernym/changelog": "^0.3.0",
+    "@hypernym/changelog": "^0.10.0",
     "typescript": "^7.0.2"
   }
 }
