@@ -1,19 +1,23 @@
 {
   "compilerOptions": {
     "target": "ESNext",
-    "module": "ESNext",
-    "moduleResolution": "Bundler",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
     "lib": ["DOM", "DOM.Iterable", "ESNext"],
-    "skipLibCheck": true,
     "strict": true,
-    "allowJs": true,
     "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "isolatedDeclarations": true,
+    "declaration": true,
     "resolveJsonModule": true,
     "allowImportingTsExtensions": true,
-    "paths": {
-      "@": ["${configDir}/src"],
-      "@/*": ["${configDir}/src/*"]
-    }
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "exactOptionalPropertyTypes": true,
+    "noUnusedLocals": true
   },
   "include": [
     "${configDir}/src/**/*",
